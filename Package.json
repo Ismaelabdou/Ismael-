@@ -1,0 +1,27 @@
+{
+  "name": "nct-ai-api",
+  "version": "1.0.0",
+  "description": "NCT AI API - Assistant intelligent WhatsApp de Next Com Technology",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nct",
+    "nct-ai",
+    "whatsapp",
+    "whatsapp-cloud-api",
+    "artificial-intelligence",
+    "next-com-technology"
+  ],
+  "author": "Next Com Technology",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "openai": "^5.12.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
